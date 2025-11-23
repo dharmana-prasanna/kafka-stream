@@ -1,0 +1,14 @@
+dependencies {
+    // Common models and utilities
+    implementation project(':common')
+    
+    // Kafka Producer
+    implementation "org.apache.kafka:kafka-clients:${kafka.version}"
+}
+
+application {
+    mainClass = 'com.example.kafka.producer.EventProducer'
+}
+
+apply plugin: 'application'
+

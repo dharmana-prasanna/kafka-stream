@@ -1,0 +1,8 @@
+dependencies {
+    // Kafka clients for serialization
+    implementation "org.apache.kafka:kafka-clients:${kafka.version}"
+    
+    // JSON processing
+    implementation 'com.fasterxml.jackson.core:jackson-databind:2.15.3'
+}
+

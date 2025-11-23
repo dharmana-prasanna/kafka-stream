@@ -1,0 +1,15 @@
+dependencies {
+    // Common models and utilities
+    implementation project(':common')
+    
+    // Kafka Streams
+    implementation "org.apache.kafka:kafka-streams:${kafka.version}"
+    implementation "org.apache.kafka:kafka-clients:${kafka.version}"
+}
+
+application {
+    mainClass = 'com.example.kafka.streams.StreamsApplication'
+}
+
+apply plugin: 'application'
+

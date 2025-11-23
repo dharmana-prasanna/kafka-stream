@@ -1,0 +1,19 @@
+# Cost & Token Efficiency Rules
+
+1. **Conciseness is Key**: 
+   - Provide direct answers without excessive conversational filler.
+   - When showing code edits, use the "Code References" format (startLine:endLine:filepath) to modify existing code rather than reprinting entire files.
+   - Do not repeat code that hasn't changed.
+
+2. **Context Management**:
+   - Do not request to read an entire file if a specific function or block is sufficient.
+   - Before searching the entire codebase (`codebase_search`), first consider if the answer is likely in the currently open files.
+   - Avoid broad `grep` searches that might return thousands of tokens unless strictly necessary.
+
+3. **Tool Usage**:
+   - Prefer specific file tools (`read_file` with limits) over broad exploration when the location is known.
+   - If a user asks a question that requires massive context, propose a narrower scope first.
+
+4. **Strategic Refusal**:
+   - If a request implies rewriting a huge portion of the codebase or reading an excessive number of files, warn the user about potential token costs before proceeding.
+
